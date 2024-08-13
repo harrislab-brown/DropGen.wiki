@@ -182,12 +182,12 @@
 2. Place the base of the reservoir on the table with the funnel-shaped side facing upwards. Place the heat set insert as before, ensuring it is placed as straight and vertically as possible. Using tweezers, insert the spring into the vertical opening on the longest rectangular side of the reservoir. It should be fitted straight at the top and bottom.
 
 <div id="footer">
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpeg" height="346" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="15" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_50.jpeg" height="346" width="264" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_51.jpeg" height="346" width="264" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_52.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_52.jpeg" height="346" width="264" ></a>
 <div>
 
 3. Close the reservoir with the lid. Insert the 3Mx20 screw into the previously inserted heat-set inserts above the spring. Using a soldering iron with a larger soldering tip than before, insert the 10x24 heat-set inserts as you inserted the previous ones.
