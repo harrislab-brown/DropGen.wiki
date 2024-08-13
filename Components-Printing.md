@@ -24,9 +24,9 @@
 4. and give the new project a name.
 
 <div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="10" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_05.jpg" height="450" width="360" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="20" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="400" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="420" ></a>
 <div>
     
 5. To upload the file you just downloaded from GitHub, double-click on the project to open it and click "Upload" in the top right corner of the left sidebar.
