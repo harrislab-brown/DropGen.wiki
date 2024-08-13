@@ -29,8 +29,6 @@
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="400" ></a>
 <div>
     
-    ![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_05.jpg)
-    
 5. To upload the file you just downloaded from GitHub, double-click on the project to open it and click "Upload" in the top right corner of the left sidebar.
     
     ![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_06.jpg)
