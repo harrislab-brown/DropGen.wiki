@@ -4,11 +4,9 @@ Wear gloves!
 2. Next, fill the container until excess oil drips into the overflow container.
 
 <div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_93.jpg" height="236" width="420" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="264" width="20" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_93.jpg" height="264" width="469" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="264" width="20" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_94.jpg" height="264" width="469" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="264" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_94.jpg" height="236" width="420" ></a>
 <div>
 
 3. Now we need to remove the remaining air in the nozzle component. To do this, press your finger on the opening of the nozzle from which the droplets would emerge to prevent liquid from dripping during the following process. Now turn the nozzle around so that the 3D printer nozzle is pointing upwards and your finger is still resting on it. Lower the nozzle component until it is at a height below the reservoir. Lift your finger and rotate the nozzle clockwise at different angles, while tapping a little on its side. Liquid will spray out, which is not a bad thing. After having done this for a few seconds and the liquid sprays out continuously, put your finger back on the nozzle, turn it around and reattach it to the magnet.
