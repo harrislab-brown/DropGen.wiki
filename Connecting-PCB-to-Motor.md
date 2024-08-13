@@ -8,7 +8,7 @@
         
     b. Then, look up “Serial Monitor” and click “Install” and “Enable”.
         
-        ![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_87.png)
+    ![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_87.png)
         
 3. Once, you have finished installing the extensions, scroll to the Top Bar, click “File” and “Open” to open the “Filament_DropGen-main” folder from your downloads or from wherever you have moved it to.
     
