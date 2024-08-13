@@ -136,11 +136,11 @@
 
 <div id="footer">
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_39.jpg" height="260" width="198" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="20" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_40.jpg" height="260" width="198" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="20" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_41.jpg" height="260" width="198" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="20" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_42.jpg" height="260" width="198" ></a>
 <div>
 
