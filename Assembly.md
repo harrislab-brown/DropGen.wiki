@@ -36,11 +36,11 @@
 
 
 <div id="footer">
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="75" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="50" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_13.jpg" height="450" width="360" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="20" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_14.jpg" height="450" width="360" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="75" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="50" ></a>
 <div>
 
 
