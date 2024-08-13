@@ -40,7 +40,7 @@ Wear gloves!
 <div>
 
 <div id="footer">
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="472" width="10" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="472" width="5" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_101.jpg" height="495" width="861" ></a>
 <div>
 
