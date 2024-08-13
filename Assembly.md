@@ -165,3 +165,136 @@
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_47.jpg" height="346" width="264" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
 <div>
+
+
+## Reservoir:
+
+1. As with the nozzle component, carefully remove the 3D-printed supports from the reservoir. If necessary, use the CAD files as a guide for the parts to be removed.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_48.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_49.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<div>
+
+2. Place the base of the reservoir on the table with the funnel-shaped side facing upwards. Place the heat set insert as before, ensuring it is placed as straight and vertically as possible. Using tweezers, insert the spring into the vertical opening on the longest rectangular side of the reservoir. It should be fitted straight at the top and bottom.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_50.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_51.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_52.jpg" height="346" width="264" ></a>
+<div>
+
+3. Close the reservoir with the lid. Insert the 3Mx20 screw into the previously inserted heat-set inserts above the spring. Using a soldering iron with a larger soldering tip than before, insert the 10x24 heat-set inserts as you inserted the previous ones.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_53.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_54.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_55.jpg" height="346" width="264" ></a>
+<div>
+
+4. Take the two remaining rubber washes and place each on the shorter end of one of the two remaining 10-24 to 8-inch barbs. Then carefully screw the barbs into the 3D print, again with the shorter side facing down, into the heatset inserts.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_56.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_57.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<div>
+
+## Mounting to Motor:
+
+1. Place the clamp and the upper part of the nozzle section together. Make sure that the magnetic side of the nozzle part is facing the clamp. Connect the two parts by tightening the M4x8 screws from the clamp side.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_58.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_59.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<div>
+
+2. Screw the clamp to the shorter rectangular sides of the stepper motor linear actuator using the M5x8 screws. 
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_60.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_61.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<div>
+
+3. Now align the container so that its long rectangular side is facing the long rectangular side of the stepper motor linear actuator. Attach the container to the motor using four M5x8 Ball-Ended Thrust Screws and an Allen wrench.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_62.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_63.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_64.jpg" height="346" width="264" ></a>
+<div>
+
+4. In the same way as you attached the container to the stepper motor linear actuator, now attach the lower supports to the actuator using four more M5x8  Ball-Ended Thrust Screws.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_65.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_66.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<div>
+
+5. Place the lower part of the nozzle component on the upper part, which is attached to the clamp and the motor. Then hold one end of the hose to the barb on the nozzle and the other to the center barb on the reservoir to measure the length. Let the hose hang loose in the middle to give it extra length. Cut the hose to the measured length and slip one open end of the hose over one barb and the other end over the other barb, making sure that it seals so that no liquid leaks later. Hold one end of the hose to the edge of the reservoir and the other to the table to measure how long the hose needs to be for the overflow container. Then cut it to the measured length. Slip one opening of the hose onto the barb of the reservoir and leave the other open.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_67.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_68.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
+<div>
+
+6. Now the piezo wires must be extended through the solid wires. To connect them, use the same color of piezo wire and solid wire. Heat a soldering iron with a flat tip, if possible. Melt some of the solder wire onto the solid wire and onto the tip of the soldering iron. Then place the solid wire on the piezo wire so that they are touching and heat the previously applied solder on the solid wire so that it melts onto the piezo wire and thus connects the wires. Potentially, add more solder wire if necessary. Repeat the process with the other colored wires.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_69.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_70.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_71.jpg" height="346" width="264" ></a>
+<div>
+
+7. Thread a heat-shrink tube onto each solid wire and shrink them with a heat gun. Form an oval loop from the piezo wire. Take a cable tie and thread one end into the center of the loop and the other end around the tube and solid wires and tighten the cable tie. Repeat the process with a second cable tie and then carefully pull the cable ties apart so that the oval loop expands and becomes flat. The cable ties serve as strain relief and ensure that the piezo is not pulled out of the component if the wire is accidentally pulled. Twist the black and red solid wires together and attach them to the hose with two cable ties: one at the minimum height of the hose connecting the nozzle and container, and one in the middle of the minimum height and the nozzle.
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_72.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_73.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_74.jpg" height="346" width="264" ></a>
+<div>
+
+8. Take two ferrules and place one around the end of each of the solid wires. Use a ferrule crimper to crimp them onto the wires. 
+
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="15" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_75.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_76.jpg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_77.jpg" height="346" width="264" ></a>
+<div>
+
+9. Where exactly glued end-stop
