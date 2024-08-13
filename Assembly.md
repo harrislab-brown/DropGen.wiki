@@ -1,4 +1,4 @@
-### What You Need:
+## What You Need:
 
 - [ ]  3D printed components
 - [ ]  Ball Bearings (sizes?)
@@ -30,7 +30,7 @@
 - [ ]  Stepper motor (which?)
 - [ ]  M7 3D printer nozzle
 
-### Nozzle:
+## Nozzle:
 
 1. First, carefully remove the 3D printing supports on the nozzle, either with small pliers or with your fingers. If necessary, use the 3D CAD files to see what needs to be removed.
 
@@ -136,11 +136,11 @@
 
 <div id="footer">
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_39.jpg" height="260" width="198" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="10" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="15" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_40.jpg" height="260" width="198" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="10" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="15" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_41.jpg" height="260" width="198" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="10" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="15" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_42.jpg" height="260" width="198" ></a>
 <div>
 
