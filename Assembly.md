@@ -135,6 +135,7 @@
 10.  Now turn to the upper part of the nozzle module. Take six 1/8 x 1/2 steel pins and gently push them into the elongated shapes with your finger, then use an Allen wrench to support the push until the flat round end meets the 3D print. Do not use too much force. If the steel pin does not insert easily, ensure it is properly aligned. Similar to the ball bearings, you can use a soldering iron with a heat-resistant tip to melt the filament that encases the pins and ensures they stay in place.
 
 <div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="10" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_39.jpg" height="260" width="198" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="260" width="20" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_40.jpg" height="260" width="198" ></a>
