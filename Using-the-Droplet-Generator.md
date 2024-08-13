@@ -35,8 +35,10 @@ Wear gloves!
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_100.jpg" height="236" width="420" ></a>
 <div>
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_101.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_101.jpg" height="472" width="820" ></a>
+<div>
 
-6. It is also advisable to configure the pulse interval, which depends on your liquid and the nozzle size. To do this, first set a very low value (e.g. 50) and switch on the "Drop Gen" button. If you do not see drops being released, slowly increase this value  (e.g., in steps of 50$\mu$s until you see drops being released.)
+6. It is also advisable to configure the pulse interval, which depends on your liquid and the nozzle size. To do this, first set a very low value (e.g. 50) and switch on the "Drop Gen" button. If you do not see drops being released, slowly increase this value  (e.g., in steps of 50\mus until you see drops being released.)
 
 ![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/bleeding.MP4)
