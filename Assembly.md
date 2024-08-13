@@ -34,98 +34,133 @@
 
 1. First, carefully remove the 3D printing supports on the nozzle, either with small pliers or with your fingers. If necessary, use the 3D CAD files as an aid to see what needs to be removed.
 
-Remove Supports             |  Remove Supports
-:-------------------------:|:-------------------------:
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_13.jpg)  |  ![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_14.jpg)
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_13.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="215" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_13.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_14.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="215" ></a>
+<div>
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_14.jpg)
 
 2. Carefully press the three ball bearings into the round indentations in the center part of the nozzle component. Optionally, use a soldering iron with a heat-set insert tip to slightly melt the filament around the pellets so that it encloses the ball bearings.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_15.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_16.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_17.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_15.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_16.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_17.jpg" height="450" width="360" ></a>
+<div>
 
 3. Turn the centerpiece of the nozzle part over. Using a small wooden stick, spread the round indentation in the middle with superglue and insert one of the magnets.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_18.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_19.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_20.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_18.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_19.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_20.jpg" height="450" width="360" ></a>
+<div>
 
 4. Turn to the bottom part of the nozzle component and place it with the flat side on the table. Arrange six of the M3 heat-set inserts in the vertical holes arranged in a circle so that the twisted bolt-like part of the inserts is in the 3D print. Use a soldering iron with the tip of a heat-set insert and carefully apply pressure to each heat-set insert until the height of its top matches the 3D print. Make sure that you hold the soldering iron as vertically as possible to insert the inserts straight.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_21.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_22.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_23.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_21.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_22.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_23.jpg" height="450" width="360" ></a>
+<div>
 
 5. Place the hexagon nut with the round side facing up in the center cavity of the droplet nozzle. Once you ensure that it is straight, use a C-clamp to push it into the 3D print until its top reaches the height of the 3D print.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_24.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_25.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_26.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_24.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_25.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_26.jpg" height="450" width="360" ></a>
+<div>
 
 6. Use tweezers to insert the small O-ring into the hexagon and make sure that it lies "flat" where it meets the hexagon. Screw in the 3D printer nozzle with the desired droplet diameter.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_27.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_28.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_29.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_27.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_28.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_29.jpg" height="450" width="360" ></a>
+<div>
 
 7. Use a #10-24 hand-held screw tap to cut a thread in the 3D-printed hole. Turn the tap until it comes out the other side of the sidewall. Take a washer and a 10-24 - 8 inch barb and place the washer on the short side of the barb. Then carefully screw the barb into the hole, making sure it seals.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_30.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_31.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_32.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_30.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_31.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_32.jpg" height="450" width="360" ></a>
+<div>
 
 8. Turn the component so that the funnel-shaped side is facing you. Place the larger O-ring on the inside and make sure that it has no dents and is aligned with the 3D print. Place the piezo on top and insert the wires of the piezo into one of the tube-shaped cavities. Take the centerpiece of the nozzle part, rotate it so that the magnet is facing the piezo, and place the two parts on top of each other.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_33.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_34.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_35.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_33.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_34.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_35.jpg" height="450" width="360" ></a>
+<div>
 
 9. Take six of the M3x18 screws. Insert them into the six holes in the centerpiece and screw them tight to connect the lower and middle parts of the nozzle section. At first, only screw the screws tight enough to keep them in place, but do not tighten them yet. Then tighten the screws evenly in a star pattern so that the O-ring stays in place. The screws should be snug but not too tight, just enough to compress the O-ring and seal the 3D print to the piezo.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_36.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_37.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_38.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_36.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_37.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_38.jpg" height="450" width="360" ></a>
+<div>
 
 10.  Now turn to the upper part of the nozzle module. Take six 1/8 x 1/2 steel pins and gently push them into the elongated shapes with your finger at first, then use an Allen wrench to support the push until the flat round end meets the 3D print. Do not use too much force. If the steel pin does not insert easily, make sure it is properly aligned. Similar to the ball bearings, you can use a soldering iron with a heat-resistant tip to melt the filament that encases the pins and ensures they stay in place.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_39.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_40.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_41.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_42.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_39.jpg" height="342" width="274" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="342" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_40.jpg" height="342" width="274" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="342" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_41.jpg" height="342" width="274" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="342" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_42.jpg" height="342" width="274" ></a>
+<div>
 
 11. Then place the upper part of the nozzle module with the circular indentation facing upwards on the flat side of the remaining droplet nozzle. Place the magnet WITHOUT superglue in the circular indentation to check which side must face the 3D print so that the magnets attract and do not repel each other. Remove the magnet and only then spread superglue in the indentation and then place the magnet with the correct side in.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_43.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_44.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_45.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="25" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_43.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_44.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_45.jpg" height="450" width="360" ></a>
+<div>
 
 12. Place the upper part of the nozzle component on the table with the magnet facing upwards. Take two more M3 heat-set inserts and insert them in the same way as you did with the inserts in the lower part of the nozzle.
 
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_46.jpg)
-
-![](https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_47.jpg)
+<div id="footer">
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="215" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_46.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="30" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_47.jpg" height="450" width="360" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="450" width="215" ></a>
+<div>
