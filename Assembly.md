@@ -241,14 +241,14 @@
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_63.jpeg" height="346" width="264" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_64.jpeg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/motor_extra.jpeg" height="346" width="264" ></a>
 <div>
 
 4. In the same way as you attached the container to the stepper motor linear actuator, now attach the lower supports to the actuator using four more M5x8  Ball-Ended Thrust Screws.
 
 <div id="footer">
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
-<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_63.jpeg" height="346" width="264" ></a>
+<a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/motor_extra2.jpeg" height="346" width="264" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="20" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/DGD_64.jpeg" height="346" width="264" ></a>
 <a href="url"><img src="https://github.com/harrislab-brown/Filament_DropGen/blob/main/Images_Wiki/white.jpg" height="346" width="156" ></a>
